@@ -21,3 +21,5 @@ class Usuario:
 
 # Git puede tener una lista la cual si un documento o carpeta
 # está dentro de la lista, la herramienta lo va a ignorar
+
+usuario_jose = Usuario('José Esteva', 'jose@correo.com', 'hola123')
