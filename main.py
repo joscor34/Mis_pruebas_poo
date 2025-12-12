@@ -1,5 +1,7 @@
+from usuario import Usuario
 
-usuario = None
+
+usuario = Usuario('José', 'jose@correo.com', 'hola')
 
 print('¡Bienvenido al sistema de compras!')
 
