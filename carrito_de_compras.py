@@ -6,3 +6,5 @@ class Carrito:
 
     def visualizar_carrito(self):
         print(self.productos)
+
+carrito_usario = Carrito([])
